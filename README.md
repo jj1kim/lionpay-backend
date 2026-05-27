@@ -3,8 +3,6 @@
 멋사 동아리원 사이에서 활동 기여도에 따라 *멋사 코인*을 주고받는 가상 지갑
 서비스의 백엔드.
 
-> 이 레포에는 4단계 챌린지를 위한 결함이 의도적으로 내장되어 있습니다.
-
 ## 기술 스택
 
 - Backend: Django 5 + Django REST Framework + djangorestframework-simplejwt (JWT)
@@ -35,7 +33,7 @@ python manage.py runserver
 
 ## AWS 배포
 
-**작년 AWS 배포 가이드** ("4. 배포해보자!" 페이지)를 그대로 따라가면 됩니다.
+**AWS 배포 가이드**를 그대로 따라가면 됩니다.
 가이드의 블로그 서비스 자리에 본 레포(`lionpay-backend`)를 대입하면 모든 step이
 그대로 작동합니다.
 
